@@ -122,7 +122,7 @@ describe('validateIncidentInput', () => {
 });
 ```
  
-See [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) for more on testing contributions.
+See [CONTRIBUTING.md](https://github.com/Laura3776/Proyecto-3-Un-c-digo-abierto-para-la-transformaci-n-digital/blob/main/CONTRIBUTING.md) for more on testing contributions.
  
 ---
  

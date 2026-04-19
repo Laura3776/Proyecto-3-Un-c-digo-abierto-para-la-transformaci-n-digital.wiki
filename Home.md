@@ -2,6 +2,8 @@
  
 Welcome to the official wiki for **SmartLog Monitor**, an open-source incident management system for IT and OT environments.
  
+**Live demo:** https://laura3776.github.io/Proyecto-3-Un-c-digo-abierto-para-la-transformaci-n-digital/
+ 
 ---
  
 ## Table of Contents
@@ -42,13 +44,13 @@ It was built for organizations managing both **IT infrastructure** (servers, net
 ## Quick Start
  
 ```bash
-git clone https://github.com/Laura3776/Proyecto-2-Un-software-para-la-transformaci-n-digital.git
-cd Proyecto-2-Un-software-para-la-transformaci-n-digital
+git clone https://github.com/Laura3776/Proyecto-3-Un-c-digo-abierto-para-la-transformaci-n-digital.git
+cd Proyecto-3-Un-c-digo-abierto-para-la-transformaci-n-digital
 python -m http.server 8000
 # Open http://localhost:8000
 ```
  
-See the [README](../blob/main/README.md) for full deployment instructions.
+See the [README](https://github.com/Laura3776/Proyecto-3-Un-c-digo-abierto-para-la-transformaci-n-digital/blob/main/README.md) for full deployment instructions.
  
 ---
  
@@ -63,4 +65,4 @@ See the [README](../blob/main/README.md) for full deployment instructions.
  
 ---
  
-*SmartLog Monitor is distributed under the [MIT License](../blob/main/LICENSE).*
+*SmartLog Monitor is distributed under the [MIT License](https://github.com/Laura3776/Proyecto-3-Un-c-digo-abierto-para-la-transformaci-n-digital/blob/main/LICENSE).*

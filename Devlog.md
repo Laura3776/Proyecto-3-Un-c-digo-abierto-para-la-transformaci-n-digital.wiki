@@ -99,5 +99,13 @@ The frontend requires zero changes — only `storage.js` is replaced. This is th
 See the [How to Add Features](How-to-Add-Features) page for the migration guide.
  
 ---
+
+## Published on LinkedIn
+
+This devlog has been published on LinkedIn as part of the open source release.
+
+[View post on LinkedIn](https://www.linkedin.com/posts/laura-s%C3%A1nchez-manzanares-3b97b6404_smartlog-monitor-from-classroom-project-share-7451963957751304193-UIL4?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGdYeb0BpOWMsTc67cgJ2XQPXRNsSNeH91A)
+
+---
  
 ← [How to Add Features](How-to-Add-Features) · [Home](Home) →
